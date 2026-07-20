@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Float Card Example</title>
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    background:#f5f5f5;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+/* Parent Container */
+.wrapper{
+    width:90%;
+    margin:30px auto;
+}
+
+/* Left Section */
+.main_div{
+    width:48%;
+    float:left;
+    background:#F9F1F1;
+    padding:20px;
+}
+
+/* Right Section */
+.main_div1{
+    width:48%;
+    float:right;
+    background:#F9F1F1;
+    padding:20px;
+}
+
+/* Card */
+.card{
+    width:100%;
+    background:white;
+    box-shadow:0px 5px 10px rgba(0,0,0,0.2);
+}
+
+.card img{
+    width:100%;
+    display:block;
+}
+
+.container{
+    padding:15px;
+}
+
+/* Clear Float */
+.clearfix::after{
+    content:"";
+    display:block;
+    clear:both;
+}
+
+</style>
+
+</head>
+<body>
+
+<div class="wrapper clearfix">
+
+    <div class="main_div">
+
+        <h2>Left Card</h2>
+        <p>Float Left Example</p>
+
+        <div class="card">
+
+            <img src="https://images.pexels.com/photos/11035386/pexels-photo-11035386.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1">
+
+            <div class="container">
+                <h3>JavaTpoint</h3>
+                <p>Learn CSS Float</p>
+            </div>
+
+        </div>
+
+    </div>
+
+
+
+    <div class="main_div1">
+
+        <h2>Right Card</h2>
+        <p>Float Right Example</p>
+
+        <div class="card">
+
+            <img src="https://images.pexels.com/photos/11035386/pexels-photo-11035386.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1">
+
+            <div class="container">
+                <h3>JavaTpoint</h3>
+                <p>Learn CSS Float</p>
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+
+</body>
+</html>
